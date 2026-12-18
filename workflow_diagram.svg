@@ -1,0 +1,178 @@
+<svg viewBox="0 0 1440 960" width="1440" height="960" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .bg { fill: #0f1117; }
+      .box { fill: #181c26; stroke: #374151; stroke-width: 1px; rx: 6px; }
+      .box-accent { fill: #181c26; stroke: #38bdf8; stroke-width: 1px; rx: 6px; }
+      .box-container { fill: #12151e; stroke: #374151; stroke-width: 1px; rx: 6px; }
+      .title { font-family: 'Segoe UI', Arial, sans-serif; font-weight: bold; font-size: 17px; fill: #f1f5f9; }
+      .subtitle { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #9ca3af; }
+      .header { font-family: 'Segoe UI', Arial, sans-serif; font-weight: bold; font-size: 13px; fill: #f1f5f9; }
+      .header-accent { font-family: 'Segoe UI', Arial, sans-serif; font-weight: bold; font-size: 13px; fill: #38bdf8; }
+      .body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 11px; fill: #9ca3af; }
+      .sub { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; fill: #9ca3af; }
+      .line { stroke: #475569; stroke-width: 1px; fill: none; }
+      .line-arrow { stroke: #38bdf8; stroke-width: 1px; fill: none; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrow-dim" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 10 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="960" class="bg"/>
+
+  <!-- Top Title -->
+  <text x="40" y="38" class="title">IMAGEAGENT: AUTONOMOUS MULTI-MODEL VISUAL STUDIO ARCHITECTURE</text>
+  <text x="40" y="58" class="subtitle">Hugging Face ZeroGPU Diffusion  •  Cloudflare Workers AI Edge  •  4-Layer Vector SVG Engine  •  Gemini 3.1 Director</text>
+  <line x1="40" y1="68" x2="1400" y2="68" stroke="#374151" stroke-width="1"/>
+
+  <!-- User Input -->
+  <rect x="500" y="85" width="440" height="55" class="box-accent"/>
+  <text x="515" y="108" class="header">User Request (Prompt / Reference Image / Logo)</text>
+  <text x="515" y="126" class="sub">CLI: python cli.py  |  Flags: --models, --reference, --svg, --cloudflare</text>
+  <line x1="720" y1="140" x2="720" y2="165" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <!-- Intent Router -->
+  <rect x="450" y="165" width="540" height="60" class="box-accent"/>
+  <text x="465" y="188" class="header">Intent Router &amp; Gemini 3.1 Flash Lite Prompt Director</text>
+  <text x="465" y="204" class="sub">Analyzes intent: Photorealism vs. Image-to-Image Restyling vs. Vector SVG Logo</text>
+  <text x="465" y="218" class="sub">Calibrates cinematic optics (35mm f/1.4), volumetric atmosphere &amp; SVG tokens</text>
+
+  <!-- Routing Lines -->
+  <path d="M 450 195 L 260 195 L 260 250" class="line-arrow" marker-end="url(#arrow)"/>
+  <path d="M 720 225 L 720 250" class="line-arrow" marker-end="url(#arrow)"/>
+  <path d="M 990 195 L 1180 195 L 1180 250" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <!-- Left: Hugging Face ZeroGPU Studio -->
+  <rect x="40" y="250" width="440" height="555" class="box-container"/>
+  <text x="55" y="275" class="header">Hugging Face ZeroGPU Diffusion Studio</text>
+  <text x="55" y="292" class="sub">Parallel multi-model execution with circuit-breaker failover</text>
+
+  <rect x="55" y="305" width="410" height="50" class="box"/>
+  <text x="68" y="326" class="header">Parallel Dispatcher (ThreadPoolExecutor)</text>
+  <text x="68" y="344" class="sub">Concurrent non-blocking execution across 4 ZeroGPU spaces</text>
+  <line x1="260" y1="355" x2="260" y2="375" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <!-- HF Models -->
+  <rect x="55" y="375" width="410" height="52" class="box"/>
+  <text x="68" y="396" class="body">black-forest-labs/FLUX.1-schnell</text>
+  <text x="68" y="414" class="sub">12B Transformer • 4 Steps (~8s) • Ultra-fast photorealism</text>
+
+  <rect x="55" y="435" width="410" height="52" class="box"/>
+  <text x="68" y="456" class="body">black-forest-labs/FLUX.1-dev</text>
+  <text x="68" y="474" class="sub">12B Transformer • 28 Steps (~18s) • Distilled anatomy</text>
+
+  <rect x="55" y="495" width="410" height="52" class="box"/>
+  <text x="68" y="516" class="body">stabilityai/stable-diffusion-3.5-large</text>
+  <text x="68" y="534" class="sub">8B MMDiT • 28 Steps (~15s) • Complex scenes &amp; typography</text>
+
+  <rect x="55" y="555" width="410" height="52" class="box"/>
+  <text x="68" y="576" class="body">Tongyi-MAI/Z-Image-Turbo</text>
+  <text x="68" y="594" class="sub">6B Generative • 8 Steps (~7s) • Multi-aspect conceptual styling</text>
+  <line x1="260" y1="607" x2="260" y2="625" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <!-- Failover & I2I -->
+  <rect x="55" y="625" width="410" height="80" class="box"/>
+  <text x="68" y="646" class="header">Circuit-Breaker Failover Sentinel (hf_spaces_client.py)</text>
+  <text x="68" y="664" class="sub">Detects ZeroGPU quota reset (00:00 UTC) &amp; queue timeouts</text>
+  <text x="68" y="680" class="sub">Dynamic Failover: Auto-reroutes to Pollinations FLUX / Turbo / Sana</text>
+  <text x="68" y="696" class="sub">Zero downtime guaranteed during peak Hugging Face congestion</text>
+
+  <rect x="55" y="715" width="410" height="75" class="box"/>
+  <text x="68" y="736" class="header">Image-to-Image / Style Adapter</text>
+  <text x="68" y="754" class="sub">Models: FLUX.1-Kontext-dev &amp; Qwen/Qwen-Image-Edit</text>
+  <text x="68" y="770" class="sub">Accepts reference images (--reference) or rasterized vector logos</text>
+
+  <!-- Center: Cloudflare Workers AI Studio -->
+  <rect x="505" y="250" width="430" height="555" class="box-container"/>
+  <text x="520" y="275" class="header">Cloudflare Workers AI Edge Studio (Saltice Engine)</text>
+  <text x="520" y="292" class="sub">Serverless global edge GPU network with authenticated API</text>
+
+  <rect x="520" y="305" width="400" height="60" class="box"/>
+  <text x="535" y="328" class="header">Cloudflare AI Client (cloudflare_client.py)</text>
+  <text x="535" y="348" class="sub">Direct HTTP edge execution via CLOUDFLARE_API_TOKEN</text>
+  <line x1="720" y1="365" x2="720" y2="385" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <!-- CF Models -->
+  <rect x="520" y="385" width="400" height="64" class="box"/>
+  <text x="535" y="407" class="body">@cf/black-forest-labs/flux-1-schnell</text>
+  <text x="535" y="425" class="sub">FLUX.1 12B on Edge GPUs • Latency: 2.36s • Base64 JSON</text>
+
+  <rect x="520" y="459" width="400" height="64" class="box"/>
+  <text x="535" y="481" class="body">@cf/bytedance/stable-diffusion-xl-lightning</text>
+  <text x="535" y="499" class="sub">SDXL Lightning • Sub-2s ultra-fast generation • Binary PNG</text>
+
+  <rect x="520" y="533" width="400" height="64" class="box"/>
+  <text x="535" y="555" class="body">@cf/stabilityai/stable-diffusion-xl-base-1.0</text>
+  <text x="535" y="573" class="sub">SDXL Base Foundation Model • 1024x1024 native aesthetic</text>
+
+  <!-- Quality & Typography Sentinel -->
+  <rect x="520" y="615" width="400" height="90" class="box"/>
+  <text x="535" y="636" class="header">Quality &amp; Typography Sentinel (image_postprocessor.py)</text>
+  <text x="535" y="654" class="sub">Pillow Wordmark Typesetting: Auto-fitted typography</text>
+  <text x="535" y="670" class="sub">Integrity Sentinel: Validates dimensions &amp; variance (no blanks)</text>
+  <text x="535" y="686" class="sub">Brand Palette Extractor: 5-color dominant hex extraction</text>
+
+  <rect x="520" y="715" width="400" height="75" class="box"/>
+  <text x="535" y="736" class="header">High-Speed ZeroGPU Backup Bridge</text>
+  <text x="535" y="754" class="sub">Cloudflare Workers AI acts as an instantaneous edge fallback</text>
+  <text x="535" y="770" class="sub">Sub-2.5s synthesis ensures 100% operational uptime</text>
+
+  <!-- Right: Vector SVG Logo Engine -->
+  <rect x="960" y="250" width="440" height="555" class="box-container"/>
+  <text x="975" y="275" class="header">Precision Vector SVG Logo Engine (Saltice Subsystem)</text>
+  <text x="975" y="292" class="sub">Resolution-independent scalable vectors (svg_generator.py)</text>
+
+  <!-- SVG Layers -->
+  <rect x="975" y="305" width="410" height="64" class="box"/>
+  <text x="990" y="327" class="body">Layer 1: Gemini 3.1 Semantic SVG Synthesis</text>
+  <text x="990" y="345" class="sub">Pure XML, linear/radial gradients, &lt;filter id='glow'&gt;, clean paths</text>
+  <line x1="1180" y1="369" x2="1180" y2="379" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <rect x="975" y="379" width="410" height="64" class="box"/>
+  <text x="990" y="401" class="body">Layer 2: Iconify Vector Registry Query</text>
+  <text x="990" y="419" class="sub">Direct queries across 200,000+ open-source vectors (0 API keys)</text>
+  <line x1="1180" y1="443" x2="1180" y2="453" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <rect x="975" y="453" width="410" height="64" class="box"/>
+  <text x="990" y="475" class="body">Layer 3: Curated Offline Presets &amp; Blueprints</text>
+  <text x="990" y="493" class="sub">Falcon, Rocket, Shield, Drone, Brain (Works 100% offline)</text>
+  <line x1="1180" y1="517" x2="1180" y2="527" class="line-arrow" marker-end="url(#arrow)"/>
+
+  <rect x="975" y="527" width="410" height="64" class="box"/>
+  <text x="990" y="549" class="body">Layer 4: SVG-to-PNG Vector Rasterizer</text>
+  <text x="990" y="567" class="sub">Converts SVG to PNG reference for 3D metallic embossing</text>
+
+  <rect x="975" y="605" width="410" height="65" class="box-accent"/>
+  <text x="990" y="628" class="header">Direct Lossless Scalable Vector File (.svg)</text>
+  <text x="990" y="646" class="sub">Saved to generated_images/ • Zero pixelation at any scale</text>
+
+  <!-- Cross-Grounding Arrow from Layer 4 to Left i2i -->
+  <path d="M 975 560 L 945 560 L 945 757 L 465 757" class="line-arrow" marker-end="url(#arrow)"/>
+  <text x="680" y="748" class="sub" fill="#38bdf8">[Structural Reference: Passes SVG geometry to I2I for 3D metallic embossing]</text>
+
+  <!-- Bottom: Results Collector -->
+  <rect x="40" y="825" width="1360" height="105" class="box-container"/>
+  <text x="55" y="848" class="header">Unified Results Collector, Audit Ledger &amp; Production Asset Storage</text>
+
+  <rect x="55" y="860" width="425" height="55" class="box"/>
+  <text x="68" y="882" class="body">Audit Ledger (session_*.json)</text>
+  <text x="68" y="898" class="sub">Logs original prompt, enhanced prompt, per-model latencies &amp; audit trail</text>
+
+  <rect x="495" y="860" width="440" height="55" class="box"/>
+  <text x="508" y="882" class="body">High-Res Raster Outputs (*.png)</text>
+  <text x="508" y="898" class="sub">1024x1024 photorealistic renders from FLUX.1, SD 3.5 &amp; Cloudflare Edge</text>
+
+  <rect x="950" y="860" width="435" height="55" class="box"/>
+  <text x="963" y="882" class="body">Lossless Scalable Vectors (*.svg)</text>
+  <text x="963" y="898" class="sub">Clean, mathematically scalable SVG vectors for corporate logos &amp; icons</text>
+
+  <!-- Connectors into bottom box -->
+  <line x1="260" y1="805" x2="260" y2="825" class="line-arrow" marker-end="url(#arrow)"/>
+  <line x1="720" y1="805" x2="720" y2="825" class="line-arrow" marker-end="url(#arrow)"/>
+  <line x1="1180" y1="805" x2="1180" y2="825" class="line-arrow" marker-end="url(#arrow)"/>
+</svg>

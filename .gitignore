@@ -1,0 +1,19 @@
+# Environment & Secrets (NEVER COMMIT)
+.env
+*.env
+!.env.example
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated Outputs (keep docs/ screenshots tracked)
+generated_images/*
+!generated_images/.gitkeep
+
+# Temp & OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
